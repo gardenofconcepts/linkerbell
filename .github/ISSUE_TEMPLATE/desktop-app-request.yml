@@ -1,0 +1,28 @@
+name: Desktop app request
+description: Links to a service should open in its Mac app (like Zoom, Slack or Spotify).
+labels: [desktop-app]
+body:
+  - type: input
+    id: app
+    attributes:
+      label: App
+      placeholder: "Example Meet"
+    validations:
+      required: true
+  - type: textarea
+    id: links
+    attributes:
+      label: Example links
+      description: The web links that should open in the app. Please replace private IDs with made-up ones.
+      placeholder: "https://example.com/meeting/123"
+    validations:
+      required: true
+  - type: input
+    id: scheme
+    attributes:
+      label: App link scheme (if you know it)
+      placeholder: "examplemeet://join?id=123"
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything else

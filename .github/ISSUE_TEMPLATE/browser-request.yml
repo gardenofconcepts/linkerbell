@@ -1,0 +1,34 @@
+name: Browser request
+description: A browser LinkerBell doesn't know yet, or a browser feature (profiles, windows, private mode).
+labels: [browser]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Browser
+      placeholder: "Example Browser 12"
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Download page
+  - type: input
+    id: bundle
+    attributes:
+      label: Bundle ID (optional)
+      description: "Terminal: osascript -e 'id of app \"Example Browser\"'"
+  - type: checkboxes
+    id: wanted
+    attributes:
+      label: What should work?
+      options:
+        - label: Open links in it
+        - label: Its profiles
+        - label: Its open windows and tabs
+        - label: Private windows
+        - label: Bookmarks
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything else

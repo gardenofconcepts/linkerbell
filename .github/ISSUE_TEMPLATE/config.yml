@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security issue
+    url: mailto:hello@linkerbell.app
+    about: Please report security issues privately by email, not as an issue.
+  - name: Questions and FAQ
+    url: https://linkerbell.app/#faq
+    about: Answers to common questions on linkerbell.app.
+  - name: Email
+    url: mailto:hello@linkerbell.app
+    about: Anything that doesn't fit an issue.
